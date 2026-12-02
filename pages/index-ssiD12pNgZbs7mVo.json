@@ -864,6 +864,18 @@
                               },
                               {
                                 "attributes": {
+                                  "value": "Fic"
+                                },
+                                "components": [
+                                  {
+                                    "content": "Fictional",
+                                    "type": "textnode"
+                                  }
+                                ],
+                                "type": "option"
+                              },
+                              {
+                                "attributes": {
                                   "value": "DV"
                                 },
                                 "components": [
@@ -14567,6 +14579,6 @@
     "eleventyPermalink": "[]",
     "eleventySeoDescription": "[]",
     "eleventySeoTitle": "[]",
-    "head": "<script src=\"../scripts/JsonScript.js\"></script>\n<script src=\"../scripts/PageScript.js\"></script>\n<script src=\"../scripts/SheetBuilder.js\"></script>\n\n<style>\n  .powerAndTransSelector { width: 15em }\n  \n  .navbar-blur {\n    -webkit-backdrop-filter: blur(5px);\n    backdrop-filter: blur(5px);\n    \n    transform: translateZ(0);\n    will-change: transform;\n  }\n    \n  #mainHeader {\n    transition: transform 0.3s ease-in-out;\n  }\n  \n  #mainHeader.hide-header {\n    transform: translateY(-100%);\n  }\n  \n  .page-icon img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover; /* Options: cover, contain, fill, scale-down, none */\n  }\n\n</style>"
+    "head": "<script src=\"./scripts/JsonScript.js\"></script>\n<script src=\"./scripts/PageScript.js\"></script>\n<script src=\"./scripts/SheetBuilder.js\"></script>\n\n<style>\n  .powerAndTransSelector { width: 15em }\n  \n  .navbar-blur {\n    -webkit-backdrop-filter: blur(5px);\n    backdrop-filter: blur(5px);\n    \n    transform: translateZ(0);\n    will-change: transform;\n  }\n    \n  #mainHeader {\n    transition: transform 0.3s ease-in-out;\n  }\n  \n  #mainHeader.hide-header {\n    transform: translateY(-100%);\n  }\n  \n  .page-icon img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover; /* Options: cover, contain, fill, scale-down, none */\n  }\n\n</style>"
   }
 }

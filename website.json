@@ -800,7 +800,7 @@
     {
       "atRule": "",
       "selectors": [
-        "#ii294x"
+        "#originLocaleSeparator"
       ],
       "style": {
         "font-size": "1.5rem"

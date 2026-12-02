@@ -2,8 +2,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parent
-PUBLISHED_DIR = PROJECT_DIR / "_site"
-CUSTOM_DIR = PROJECT_DIR / "scripts"
+PUBLISHED_DIR = PROJECT_DIR / "docs"
+CUSTOM_DIR = PROJECT_DIR / "docs" / "scripts"
 
 class CustomHandler(SimpleHTTPRequestHandler):
 

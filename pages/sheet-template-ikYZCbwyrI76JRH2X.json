@@ -421,7 +421,7 @@
                       },
                       {
                         "attributes": {
-                          "id": "ii294x"
+                          "id": "originLocaleSeparator"
                         },
                         "classes": [
                           "ml-2",
@@ -440,9 +440,9 @@
                             "pseudoClass": null,
                             "selectors": [
                               {
-                                "active": false,
+                                "active": true,
                                 "type": "id",
-                                "value": "ii294x"
+                                "value": "originLocaleSeparator"
                               },
                               {
                                 "active": false,
@@ -455,7 +455,7 @@
                                 "value": "mr-2"
                               },
                               {
-                                "active": true,
+                                "active": false,
                                 "type": "class",
                                 "value": "text-dark"
                               }

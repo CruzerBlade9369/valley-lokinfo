@@ -125,9 +125,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const origin = document.getElementById("countryOrigin");
             const locale = document.getElementById("countryLocale");
+
             let originLocale = "";
-            if (origin.value !== "Null") originLocale = origin.value;
-            if (locale.value !== "Null") originLocale += "/" + locale.value;
+
+            if (origin.value === "Fic") {
+                templateDoc.getElementById("originLocaleSeparator").style.display = 'none'
+            }
+            else {
+                if (origin.value !== "Null") originLocale = origin.value;
+                if (locale.value !== "Null") originLocale += "/" + locale.value;
+            }
+
             templateDoc.getElementById("originLocale").textContent = originLocale;
 
             //#endregion
